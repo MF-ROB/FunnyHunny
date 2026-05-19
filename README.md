@@ -1,2 +1,4 @@
 # FunnyHunny
 Fun projects.
+I DONT KNOW WHAT THE HELL IM DOING 
+RANDOM BS ON DA JAVA F*** YEAHHHH
